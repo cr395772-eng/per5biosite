@@ -30,12 +30,17 @@ a:active {
 body {
 	background-color:#e4dfda; 
 	color:#011d4d; 
+	max-width: 1000px;
+	margin-left: auto;
+	margin-right: auto;
 	font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, 'sans-serif';
 }
 #cheezeborgor {
 	background-color: #1171CB;
-	
+    
 }
+
+
 #content {
 	padding: 15px; 
 }
@@ -46,7 +51,7 @@ float: left;
 }
 #headerdiv{
 	background-color: thistle;
-		background-image: url('blue banner.jpg');
+		background-image: url('../images/blue banner.jpg');
 		background-size: cover;
 	background-position: center;
 	font-size: 50px;
